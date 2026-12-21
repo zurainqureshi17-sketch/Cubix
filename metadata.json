@@ -1,0 +1,6 @@
+{
+  "name": "Cubix",
+  "description": "A realistic 3D Rubik's Cube game with smooth touch controls, tactile physics, and magnetic speedcube animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

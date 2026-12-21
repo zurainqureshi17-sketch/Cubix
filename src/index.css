@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    --studio-bg: #ebeef2;
+    --studio-surface: rgba(255, 255, 255, 0.92);
+    --studio-surface-solid: #ffffff;
+    --studio-border: rgba(15, 23, 42, 0.1);
+    --studio-text: #0f172a;
+    --studio-muted: #526071;
+    --studio-accent: #1d4ed8;
+    --studio-accent-text: #ffffff;
+  }
+
+  .dark {
+    --studio-bg: #101318;
+    --studio-surface: rgba(22, 26, 33, 0.92);
+    --studio-surface-solid: #161a21;
+    --studio-border: rgba(255, 255, 255, 0.1);
+    --studio-text: #f3f5f8;
+    --studio-muted: #98a2b3;
+    --studio-accent: #f3f5f8;
+    --studio-accent-text: #101318;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    background-color: var(--studio-bg);
+    color: var(--studio-text);
+    font-family: var(--font-display);
+    -webkit-tap-highlight-color: transparent;
+    touch-action: none;
+  }
+}
+
+.safe-top {
+  padding-top: max(env(safe-area-inset-top), 12px);
+}
+
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom), 14px);
+}

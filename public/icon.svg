@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#101318" />
+  <g transform="translate(256 260)">
+    <!-- Isometric Rubik's Cube -->
+    <!-- Top face (White) -->
+    <polygon points="0,-168 145,-84 0,0 -145,-84" fill="#181c24" stroke="#181c24" stroke-width="14" stroke-linejoin="round" />
+    <!-- Top tiles -->
+    <polygon points="0,-152 38,-130 0,-108 -38,-130" fill="#f8fafc" />
+    <polygon points="48,-124 86,-102 48,-80 10,-102" fill="#f59e0b" />
+    <polygon points="96,-96 134,-74 96,-52 58,-74" fill="#f8fafc" />
+    <polygon points="-48,-124 -10,-102 -48,-80 -86,-102" fill="#f8fafc" />
+    <polygon points="0,-96 38,-74 0,-52 -38,-74" fill="#f8fafc" />
+    <polygon points="48,-68 86,-46 48,-24 10,-46" fill="#2563eb" />
+    <polygon points="-96,-96 -58,-74 -96,-52 -134,-74" fill="#16a34a" />
+    <polygon points="-48,-68 -10,-46 -48,-24 -86,-46" fill="#f8fafc" />
+    <polygon points="0,-40 38,-18 0,4 -38,-18" fill="#ef4444" />
+    <!-- Left face (Green/Red mix) -->
+    <polygon points="-145,-84 0,0 0,168 -145,84" fill="#181c24" stroke="#181c24" stroke-width="14" stroke-linejoin="round" />
+    <polygon points="-132,-64 -96,-43 -96,-2 -132,-23" fill="#2563eb" />
+    <polygon points="-85,-37 -49,-16 -49,25 -85,4" fill="#ef4444" />
+    <polygon points="-38,-10 -2,11 -2,52 -38,31" fill="#16a34a" />
+    <polygon points="-132,-11 -96,10 -96,51 -132,30" fill="#16a34a" />
+    <polygon points="-85,16 -49,37 -49,78 -85,57" fill="#16a34a" />
+    <polygon points="-38,43 -2,64 -2,105 -38,84" fill="#facc15" />
+    <polygon points="-132,42 -96,63 -96,104 -132,83" fill="#f8fafc" />
+    <polygon points="-85,69 -49,90 -49,131 -85,110" fill="#16a34a" />
+    <polygon points="-38,96 -2,117 -2,158 -38,137" fill="#ef4444" />
+    <!-- Right face (Red/Orange mix) -->
+    <polygon points="145,-84 0,0 0,168 145,84" fill="#181c24" stroke="#181c24" stroke-width="14" stroke-linejoin="round" />
+    <polygon points="132,-64 96,-43 96,-2 132,-23" fill="#facc15" />
+    <polygon points="85,-37 49,-16 49,25 85,4" fill="#ef4444" />
+    <polygon points="38,-10 2,11 2,52 38,31" fill="#f59e0b" />
+    <polygon points="132,-11 96,10 96,51 132,30" fill="#ef4444" />
+    <polygon points="85,16 49,37 49,78 85,57" fill="#ef4444" />
+    <polygon points="38,43 2,64 2,105 38,84" fill="#2563eb" />
+    <polygon points="132,42 96,63 96,104 132,83" fill="#f59e0b" />
+    <polygon points="85,69 49,90 49,131 85,110" fill="#f8fafc" />
+    <polygon points="38,96 2,117 2,158 38,137" fill="#2563eb" />
+  </g>
+</svg>
